@@ -1,9 +1,17 @@
-﻿using Fido2Demo;
+﻿using System.Text.Json;
+using System.Text.Json.Serialization;
+using Fido2Demo;
 using Fido2NetLib;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Rewrite;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddControllers()
+    .AddJsonOptions(options =>
+    {
+        options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter());
+    });
 
 // Configure Services
 builder.Services.AddRazorPages(opts =>
