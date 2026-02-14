@@ -11,8 +11,10 @@ namespace Fido2NetLib.Objects;
 public enum PublicKeyCredentialType
 {
     [EnumMember(Value = "public-key")]
+    [JsonStringEnumMemberName("public-key")]
     PublicKey,
 
     [EnumMember(Value = "invalid")]
+    [JsonStringEnumMemberName("invalid")]
     Invalid
 }

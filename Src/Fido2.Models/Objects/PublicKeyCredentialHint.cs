@@ -14,17 +14,20 @@ public enum PublicKeyCredentialHint
     /// Indicates that the Relying Party believes that users will satisfy this request with a physical security key. For example, an enterprise Relying Party may set this hint if they have issued security keys to their employees and will only accept those authenticators for registration and authentication.
     /// </summary>
     [EnumMember(Value = "security-key")]
+    [JsonStringEnumMemberName("security-key")]
     SecurityKey,
 
     /// <summary>
     /// Indicates that the Relying Party believes that users will satisfy this request with a platform authenticator attached to the client device.
     /// </summary>
     [EnumMember(Value = "client-device")]
+    [JsonStringEnumMemberName("client-device")]
     ClientDevice,
 
     /// <summary>
     /// Indicates that the Relying Party believes that users will satisfy this request with general-purpose authenticators such as smartphones. For example, a consumer Relying Party may believe that only a small fraction of their customers possesses dedicated security keys. This option also implies that the local platform authenticator should not be promoted in the UI.
     /// </summary>
     [EnumMember(Value = "hybrid")]
+    [JsonStringEnumMemberName("hybrid")]
     Hybrid,
 }

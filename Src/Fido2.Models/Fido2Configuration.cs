@@ -1,6 +1,7 @@
 ﻿#nullable disable
 
 using System.Runtime.Serialization;
+using System.Text.Json.Serialization;
 
 namespace Fido2NetLib;
 
@@ -115,18 +116,21 @@ public class Fido2Configuration
         /// This value indicates that the Relying Party requires backup eligible or backed up credentials.
         /// </summary>
         [EnumMember(Value = "required")]
+        [JsonStringEnumMemberName("required")]
         Required,
 
         /// <summary>
         /// This value indicates that the Relying Party allows backup eligible or backed up credentials.
         /// </summary>
         [EnumMember(Value = "allowed")]
+        [JsonStringEnumMemberName("allowed")]
         Allowed,
 
         /// <summary>
         /// This value indicates that the Relying Party does not allow backup eligible or backed up credentials.
         /// </summary>
         [EnumMember(Value = "disallowed")]
+        [JsonStringEnumMemberName("disallowed")]
         Disallowed
     }
 }

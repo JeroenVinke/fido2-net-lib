@@ -19,11 +19,13 @@ public enum AuthenticatorAttachment
     /// This value indicates platform attachment
     /// </summary>
     [EnumMember(Value = "platform")]
+    [JsonStringEnumMemberName("platform")]
     Platform,
 
     /// <summary>
     /// This value indicates cross-platform attachment.
     /// </summary>
     [EnumMember(Value = "cross-platform")]
+    [JsonStringEnumMemberName("cross-platform")]
     CrossPlatform
 }

@@ -18,24 +18,28 @@ public enum AuthenticatorTransport
     /// Indicates the respective authenticator can be contacted over removable USB.
     /// </summary>
     [EnumMember(Value = "usb")]
+    [JsonStringEnumMemberName("usb")]
     Usb,
 
     /// <summary>
     /// Indicates the respective authenticator can be contacted over Near Field Communication (NFC).
     /// </summary>
     [EnumMember(Value = "nfc")]
+    [JsonStringEnumMemberName("nfc")]
     Nfc,
 
     /// <summary>
     /// Indicates the respective authenticator can be contacted over Bluetooth Smart (Bluetooth Low Energy / BLE).
     /// </summary>
     [EnumMember(Value = "ble")]
+    [JsonStringEnumMemberName("ble")]
     Ble,
 
     /// <summary>
     /// Indicates the respective authenticator can be contacted over over ISO/IEC 7816 smart card with contacts.
     /// </summary>
     [EnumMember(Value = "smart-card")]
+    [JsonStringEnumMemberName("smart-card")]
     SmartCard,
 
     /// <summary>
@@ -43,6 +47,7 @@ public enum AuthenticatorTransport
     /// and proximity mechanisms. This supports, for example, authentication on a desktop computer using a smartphone.
     /// </summary>
     [EnumMember(Value = "hybrid")]
+    [JsonStringEnumMemberName("hybrid")]
     Hybrid,
 
     /// <summary>
@@ -50,5 +55,6 @@ public enum AuthenticatorTransport
     /// These authenticators are not removable from the client device.
     /// </summary>
     [EnumMember(Value = "internal")]
+    [JsonStringEnumMemberName("internal")]
     Internal,
 }
